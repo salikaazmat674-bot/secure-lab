@@ -69,3 +69,14 @@ if (!process.env.TARGET) describe("unit tests", () => {
     expect(db.run).not.toHaveBeenCalled();
   });
 });
+describe("Output Encoding", () => {
+  test("HTML special characters are escaped", () => {
+    expect(r.escapeHTML("<script>alert(1)</script>"))
+      .toBe("&lt;script&gt;alert(1)&lt;/script&gt;");
+  });
+
+  test("student name is safely displayed", () => {
+    expect(r.displayResult("<Salika>"))
+      .toBe("<h2>Student Name: &lt;Salika&gt;</h2>");
+  });
+});
