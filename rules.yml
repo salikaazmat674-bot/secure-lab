@@ -1,0 +1,17 @@
+rules:
+  - id: sql-string-concat
+    languages: [javascript]
+    severity: ERROR
+    message: SQL built by joining strings; use placeholders.
+    patterns:
+      - pattern-either:
+          - pattern: $DB.run($A + $B, ...)
+          - pattern: $DB.get($A + $B, ...)
+      - pattern-not: $DB.run("..." + "...", ...)
+      - pattern-not: $DB.run("..." + "..." + "...", ...)
+      - pattern-not: $DB.run("..." + "..." + "..." + "...", ...)
+  - id: error-stack-returned
+    languages: [javascript]
+    severity: WARNING
+    message: Internal error details returned to the user.
+    pattern: "return {..., error: $E.stack, ...};"

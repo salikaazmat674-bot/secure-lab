@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1798001211417" clover="3.2.0">
+  <project timestamp="1798001211417" name="All files">
+    <metrics statements="43" coveredstatements="43" conditionals="44" coveredconditionals="43" methods="10" coveredmethods="10" elements="97" coveredelements="96" complexity="0" loc="43" ncloc="43" packages="1" files="1" classes="1"/>
+    <file name="results.js" path="C:\Users\CITI\secure-lab\results.js">
+      <metrics statements="43" coveredstatements="43" conditionals="44" coveredconditionals="43" methods="10" coveredmethods="10"/>
+      <line num="2" count="14" type="stmt"/>
+      <line num="3" count="33" type="stmt"/>
+      <line num="5" count="1" type="stmt"/>
+      <line num="6" count="1" type="stmt"/>
+      <line num="9" count="6" type="cond" truecount="4" falsecount="0"/>
+      <line num="10" count="1" type="stmt"/>
+      <line num="12" count="5" type="stmt"/>
+      <line num="16" count="9" type="cond" truecount="2" falsecount="0"/>
+      <line num="17" count="8" type="stmt"/>
+      <line num="18" count="8" type="cond" truecount="2" falsecount="0"/>
+      <line num="19" count="7" type="stmt"/>
+      <line num="23" count="26" type="stmt"/>
+      <line num="24" count="26" type="cond" truecount="6" falsecount="0"/>
+      <line num="25" count="6" type="stmt"/>
+      <line num="27" count="20" type="stmt"/>
+      <line num="31" count="12" type="cond" truecount="5" falsecount="0"/>
+      <line num="32" count="3" type="stmt"/>
+      <line num="34" count="9" type="cond" truecount="2" falsecount="0"/>
+      <line num="35" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="36" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="37" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="38" count="1" type="stmt"/>
+      <line num="42" count="12" type="cond" truecount="4" falsecount="0"/>
+      <line num="49" count="8" type="cond" truecount="2" falsecount="0"/>
+      <line num="50" count="7" type="cond" truecount="4" falsecount="0"/>
+      <line num="52" count="6" type="stmt"/>
+      <line num="59" count="26" type="stmt"/>
+      <line num="60" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="61" count="20" type="stmt"/>
+      <line num="63" count="4" type="stmt"/>
+      <line num="64" count="4" type="stmt"/>
+      <line num="66" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="67" count="1" type="stmt"/>
+      <line num="68" count="1" type="stmt"/>
+      <line num="70" count="3" type="stmt"/>
+      <line num="72" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="74" count="2" type="stmt"/>
+      <line num="75" count="2" type="stmt"/>
+      <line num="76" count="2" type="stmt"/>
+      <line num="82" count="1" type="stmt"/>
+      <line num="84" count="1" type="stmt"/>
+      <line num="85" count="1" type="stmt"/>
+      <line num="89" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
